@@ -1,0 +1,29 @@
+{
+  "today": "2026-12-18",
+  "built_at": "2026-12-18T10:16:59 Chicago",
+  "bytes": 23874,
+  "sha256": "a175b7f3045b6b932eea23213e4115b5388e765b53615b7b0965be6632e03d61",
+  "events": 275,
+  "venues": {
+    "wrigley": {
+      "status": "read",
+      "events": 81,
+      "complete": true
+    },
+    "sox_park": {
+      "status": "read",
+      "events": 98,
+      "complete": false
+    },
+    "soldier_field": {
+      "status": "read",
+      "events": 26,
+      "complete": true
+    },
+    "united_center": {
+      "status": "read",
+      "events": 70,
+      "complete": false
+    }
+  }
+}
