@@ -1,0 +1,67 @@
+{
+  "city": "chicago",
+  "version": "2026.12.12",
+  "files": [
+    {
+      "file": "chicago_rules.json",
+      "bytes": 4803632,
+      "sha256": "730d0004b1d0a3dcfd270902714232f10f498bdc1816e01514134f62a73409e7"
+    },
+    {
+      "file": "chicago_streets.json",
+      "bytes": 9691515,
+      "sha256": "901accf66ec9acab68d41cf5f41cd37f67d4cc25f03e42db0c3ab4460d0359ec"
+    },
+    {
+      "file": "chicago_services.json",
+      "bytes": 726207,
+      "sha256": "963d9157214c542913085e0e427b4abba65a968a8ada8e7d59a1a0dfb187d1f7"
+    }
+  ],
+  "layers": {
+    "winter_overnight_ban": 21,
+    "snow_route": 144,
+    "street_sweeping": 838,
+    "permit_zone": 9947,
+    "speed_camera": 209,
+    "red_light_camera": 366,
+    "bike_lane": 643,
+    "city_limits": 1,
+    "paid_parking": 3490,
+    "rush_hour": 337,
+    "loading_zone": 82,
+    "bus_stop": 10760,
+    "bus_lane": 291,
+    "curb_rule": 239,
+    "corner": 0,
+    "long_stay": 0,
+    "smart_streets_area": 1,
+    "event_area": 5
+  },
+  "built_at": "2026-12-12T01:35:22+00:00",
+  "services": {
+    "places": 2650,
+    "on_map": 2631,
+    "with_phone": 499,
+    "with_hours": 39,
+    "with_website": 190,
+    "tow": 485,
+    "tow_with_phone": 447,
+    "repair": 1497,
+    "repair_with_phone": 34,
+    "body": 573,
+    "body_with_phone": 4,
+    "tires": 317,
+    "tires_with_phone": 2,
+    "battery": 27,
+    "battery_with_phone": 0,
+    "locksmith": 10,
+    "locksmith_with_phone": 6,
+    "parts": 94,
+    "parts_with_phone": 7,
+    "gas": 518,
+    "gas_with_phone": 6,
+    "tow_lot": 27,
+    "tow_lot_with_phone": 3
+  }
+}
